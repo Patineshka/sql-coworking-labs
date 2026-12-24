@@ -40,4 +40,6 @@ erDiagram
         text status
     }
 ```
+Пара room_id + amenity_id уникальна. 
 
+Точные ограничения находятся в schema.sql.
