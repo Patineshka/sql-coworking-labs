@@ -1,4 +1,4 @@
--- Позитивные тесты PK, NOT NULL, UNIQUE, CHECK, DEFAULT и FK.
+-- Позитивные тесты PK, NOT NULL, UNIQUE, CHECK, DEFAULT и FK
 INSERT INTO app_user(email, full_name) VALUES ('test-constraints@example.org', 'Тест');
 INSERT INTO room(code, capacity) VALUES ('TEST-CONSTRAINTS', 3);
 INSERT INTO amenity(name) VALUES ('TEST-CONSTRAINTS');
