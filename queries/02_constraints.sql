@@ -1,6 +1,3 @@
--- psql: скрипт содержит ожидаемые ошибки. Запускайте БЕЗ ON_ERROR_STOP.
--- Независимые операторы продолжаются после ожидаемых ошибок. Тестовые данные
--- удаляются в конце; идентификаторы последовательностей могут увеличиться.
 -- Позитивные тесты PK, NOT NULL, UNIQUE, CHECK, DEFAULT и FK.
 INSERT INTO app_user(email, full_name) VALUES ('test-constraints@example.org', 'Тест');
 INSERT INTO room(code, capacity) VALUES ('TEST-CONSTRAINTS', 3);
